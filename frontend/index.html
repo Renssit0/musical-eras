@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musical Timeline</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>A History of Western Music</h1>
+    <p class="subtitle">Scroll to travel through the ages</p>
+  </header>
+
+  <div class="timeline-wrapper">
+    <div class="timeline-track">
+      <svg class="brush-line" id="brushLine" preserveAspectRatio="none"></svg>
+      <div class="timeline-content" id="timelineContent">
+        <div class="loading">Loading composers...</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "musical-timeline",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "backend": "node backend/server.js",
+    "frontend": "vite frontend --port 5173"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
